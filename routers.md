@@ -15,4 +15,4 @@ By default (`behavior.followroads` = `true`), the walker follow roads as defined
 ![](https://github.com/dracoapi/dracowalker/blob/screenshots/stops%20router%20-%20do%20not%20follow%20roads.png?raw=true)
 
 ## Creature router, don't follow roads
-![](https://github.com/dracoapi/dracowalker/blob/screenshots/stops%20router%20-%20follow%20roads.png?raw=true)
+![](https://github.com/dracoapi/dracowalker/blob/screenshots/creature%20-%20do%20not%20follow%20roads.png?raw=true)
