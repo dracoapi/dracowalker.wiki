@@ -1,7 +1,18 @@
-There are 3 routes
+## Config
+There are 3 routers
 * `stand`: stand still, don't move
 * `stops`: go from stop to stop
 * `creatures`: go from creature to creature, or stop of no creature around
 
 You can also modify behavior in config to make it follow roads or not.  
 By default (`behavior.followroads` = `true`), the walker follow roads as defined by Google maps. If you set it to `false`, it will go straight from object to object. It will be less human but more effective.
+
+## Examples
+### Stops router, follow roads
+![](https://github.com/dracoapi/dracowalker/blob/screenshots/stops%20router%20-%20follow%20roads.png?raw=true)
+
+### Stops router, don't follow roads
+![](https://github.com/dracoapi/dracowalker/blob/screenshots/stops%20router%20-%20do%20not%20follow%20roads.png?raw=true)
+
+## Creature router, don't follow roads
+![](https://github.com/dracoapi/dracowalker/blob/screenshots/stops%20router%20-%20follow%20roads.png?raw=true)
