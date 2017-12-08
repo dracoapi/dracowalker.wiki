@@ -1,3 +1,4 @@
 Welcome to the dracowalker wiki!
 
-How-To: [[routers]]
+Install video: [[install]]    
+How to configure [[routers]]
