@@ -1,3 +1,5 @@
+# Updating dracowalker
+
 To update, go to the root folder of dracowalker and:
 ```
 git reset --hard HEAD
