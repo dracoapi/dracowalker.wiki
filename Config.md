@@ -1,7 +1,7 @@
 Configuration is done via a `config.yaml` file in the data directory.  
 There is a example file to start with.
 
-## Credentials
+## Credentials (mandatory)
 Define how the bot is connecting to the server.
 You don't have to but it's better to define a deviceId. Ideally the same as your phone, or you can generate one.  
 For example here: https://www.guidgenerator.com/ (choose uppercase).
@@ -13,12 +13,37 @@ credentials:
   password: your password
 ```
 
+## Position (mandatory)
+```
+pos:
+  lat: 48.867383
+  lng: 2.313631
+```
+
 ## UI & Running multiple bots
 If you want to run multiple instances on the same machine and still use the UI, you need to configure a different port for each instance. The is done through the `ui.port` setting.
 ```
 ui:
   enabled: true
   port: 8001
+```
+
+## Inventory auto-clean
+You can define max item to keep per item type.  
+Available types: https://github.com/dracoapi/nodedracoapi/blob/d855ce9e674c2c9c46c7c39f5d1f3f3c1efe80f1/src/draco/enums.ts#L278-L310
+```
+inventory:
+  MAGIC_BALL_SIMPLE:  40 # apprentice sphere
+  MAGIC_BALL_NORMAL:  50 # master sphere
+  POTION_HEAL_1: 10 #
+  POTION_HEAL_2: 10
+  POTION_RESURRECTION_1: 20 # resurecting potion
+  RUNE_1: 10
+  RUNE_2: 10
+  RUNE_3: 10
+  FOOD_MORE_DUST: 10 # donut
+  FOOD_CALM_DOWN: 10 # Marshmallow
+  FOOD_MORE_CANDIES: 10 # ice-cream
 ```
 
 ## Routers
