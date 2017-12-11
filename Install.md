@@ -1,4 +1,4 @@
-## Install: 
+## Installing dracowalker 
 
 First install [node](https://nodejs.org) and [typescript](https://www.typescriptlang.org/index.html#download-links). Then:
 
