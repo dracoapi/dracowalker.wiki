@@ -1,4 +1,4 @@
-To update, go to the root of dracowalker and:
+To update, go to the root folder of dracowalker and:
 ```
 git pull
 tsc
