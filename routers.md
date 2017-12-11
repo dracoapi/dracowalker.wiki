@@ -1,7 +1,8 @@
 ## Config
-There are 3 routers
+There are 4 routers
+* `human`: get the first thing around (creature, chest or stop) and go there.
 * `stand`: stand still, don't move
-* `stops`: go from stop to stop
+* `stops`: go from stop to stop (loot!=
 * `creatures`: go from creature to creature, or stop of no creature around
 
 You can also modify behavior in config to make it follow roads or not.  
