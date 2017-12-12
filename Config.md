@@ -49,3 +49,10 @@ inventory:
 ## Routers
 Routers define how the bot is finding directions to walk to.  
 Zoom on how to configure [[routers]]
+
+## Logging
+By default, logging is set to `info`, you can change it to debug with the log config:
+```
+log:
+  level: debug
+```
