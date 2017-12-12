@@ -56,3 +56,4 @@ By default, logging is set to `info`, you can change it to debug with the log co
 log:
   level: debug
 ```
+This will give you more info, like loot details.
