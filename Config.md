@@ -30,7 +30,7 @@ ui:
 
 Then you can launch multiple instances by passing a config file through the command line:  
 ```
-node ./bin/app.js --config config.2.json
+node ./bin/app.js --config config.2.yaml
 ```
 
 ## Inventory auto-clean
