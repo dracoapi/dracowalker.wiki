@@ -20,12 +20,17 @@ pos:
   lng: 2.313631
 ```
 
-## UI & Running multiple bots
+## Running multiple bots
 If you want to run multiple instances on the same machine and still use the UI, you need to configure a different port for each instance. The is done through the `ui.port` setting.
 ```
 ui:
   enabled: true
   port: 8001
+```
+
+Then you can launch multiple instances by passing a config file through the command line:  
+```
+node ./bin/app.js --config config.2.json
 ```
 
 ## Inventory auto-clean
