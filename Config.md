@@ -20,6 +20,10 @@ pos:
   lng: 2.313631
 ```
 
+## Google Maps
+Needed if you ge this kind of error: `You have exceeded your daily request quota for this API`.  
+See [Google Direction](gmaps)
+
 ## Running multiple bots
 If you want to run multiple instances on the same machine and still use the UI, you need to configure a different port for each instance. The is done through the `ui.port` setting.
 ```
