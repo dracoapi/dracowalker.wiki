@@ -37,11 +37,13 @@ node ./bin/app.js --config config.2.yaml
 This is default:
 ```
 behavior:
+  catch: true
   followroads: true
   autorelease: true
   evolveperfect: false
 ```
 
+`catch = false` disable catching creature, only encounter is done  
 `followroads = false` make your walker go straight from target to target, by default it follow roads (using google directions).  
 `autorelease` make your walker release a creature after catch if it's not better than the one you already have
 `evolveperfect` (beta) automatically evolve perfect creatures 
