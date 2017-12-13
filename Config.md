@@ -33,6 +33,19 @@ Then you can launch multiple instances by passing a config file through the comm
 node ./bin/app.js --config config.2.yaml
 ```
 
+## Behavior
+This is default:
+```
+behavior:
+  followroads: true
+  autorelease: true
+  evolveperfect: false
+```
+
+`followroads = false` make your walker go straight from target to target, by default it follow roads (using google directions).  
+`autorelease` make your walker release a creature after catch if it's not better than the one you already have
+`evolveperfect` (beta) automatically evolve perfect creatures 
+
 ## Inventory auto-clean
 You can define max item to keep per item type.  
 Available types: https://github.com/dracoapi/nodedracoapi/blob/d855ce9e674c2c9c46c7c39f5d1f3f3c1efe80f1/src/draco/enums.ts#L278-L310
