@@ -8,3 +8,8 @@ Search in library for direction and activate it.
 ![](https://github.com/dracoapi/dracowalker/raw/screenshots/gmaps2.png)
 
 ![](https://github.com/dracoapi/dracowalker/raw/screenshots/gmaps3.png)
+
+Then:  
+```
+gmapKey: abcdef_XYZWG
+```
