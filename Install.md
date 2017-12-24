@@ -1,4 +1,11 @@
-## Installing dracowalker 
+## Download compiled release
+
+Download latest compiled version from https://github.com/dracoapi/dracowalker/releases.  
+Then move to [configure](config).  
+
+## Build from source
+
+This is always up to date.  
 
 First install [node](https://nodejs.org) and [typescript](https://www.typescriptlang.org/index.html#download-links). Then:
 
