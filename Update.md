@@ -1,4 +1,8 @@
-# Updating dracowalker
+# Update from compiled version
+
+Just re-download from [release](https://github.com/dracoapi/dracowalker/releases) while keeping other files (config, etc...).  
+
+# Updating from source
 
 To update, go to the root folder of dracowalker and:
 ```
