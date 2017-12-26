@@ -78,6 +78,9 @@ inventory:
 
 ## Routers
 Routers define how the bot is finding directions to walk to.  
+```
+router: human
+```
 Zoom on how to configure [[routers]]
 
 ## Logging
