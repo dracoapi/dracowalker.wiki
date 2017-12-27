@@ -47,8 +47,17 @@ This is default:
 behavior:
   catch: true
   followroads: true
-  autorelease: true
+  autorelease: false
   evolveperfect: false
+  autoalliance: false
+```
+
+you can for example do
+```
+behavior:
+  followroads: false
+  autorelease: true
+  evolveperfect: true
   autoalliance: RED
 ```
 
@@ -56,7 +65,7 @@ behavior:
 `followroads = false` make your walker go straight from target to target, by default it follow roads (using google directions).  
 `autorelease` make your walker release a creature after catch if it's not better than the one you already have  
 `evolveperfect` (beta) automatically evolve perfect creatures  
-`autoalliance` can be `RED` or `BLUE`  
+`autoalliance` can be `RED` or `BLUE` or left out to not choose an alliance 
 
 ## Inventory auto-clean
 You can define max item to keep per item type.  
