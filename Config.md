@@ -1,4 +1,4 @@
-Configuration is done via a `config.yaml` file in the data directory.  
+Configuration is done via a `config.yaml` file in the `data` directory next to the binary (or in the root folder if running from git).  
 There is a example file to start with.
 
 ## Credentials (mandatory)
