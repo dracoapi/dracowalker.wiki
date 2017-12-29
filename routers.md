@@ -8,11 +8,15 @@ There are 4 routers
 You can also decide to make it follow roads or not.  
 By default the walker follow roads as defined by Google maps. If you set it to `false`, it will go straight from object to object. It will be less human but more effective.
 
+Default is:
 ```
 router:
-  name: human
-  followroads: false
+  name: stops
+  followroads: true
+  prioritizechest: false
 ```
+
+`prioritizechest` is for human router only, set it to true to make the walker prioritize chest over stops and creatures.
 
 ## Examples
 ### Human, following roads
