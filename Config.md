@@ -63,7 +63,7 @@ behavior:
 `catch = false` disable catching creature, only encounter is done  
 `autorelease` make your walker release a creature after catch if it's not better than the one you already have  
 `evolveperfect` (beta) automatically evolve perfect creatures  
-`autoalliance` can be `RED` or `BLUE` or left out to not choose an alliance 
+`autoalliance` can be `RED` or `BLUE` or left out to not choose an alliance   
 `incubate` if true, auto incubate eggs and roost eggs  
 
 ## Inventory auto-clean
