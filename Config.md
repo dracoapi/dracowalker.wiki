@@ -49,6 +49,7 @@ behavior:
   autorelease: false
   evolveperfect: false
   autoalliance: false
+  incubate: true
 ```
 
 you can for example do
@@ -63,6 +64,7 @@ behavior:
 `autorelease` make your walker release a creature after catch if it's not better than the one you already have  
 `evolveperfect` (beta) automatically evolve perfect creatures  
 `autoalliance` can be `RED` or `BLUE` or left out to not choose an alliance 
+`incubate` if true, auto incubate eggs and roost eggs  
 
 ## Inventory auto-clean
 You can define max item to keep per item type.  
